@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "name": "agent-chat-bridge",
+  "displayName": "Agent Chat Bridge",
+  "version": "1.0.1",
+  "description": "让 Codex、MiniMax Code 与 Antigravity 在同一个项目里互相检索对方的聊天对话（只读）。",
+  "author": "Local",
+  "icon": "icon.png",
+  "darkIcon": "icon-dark.png",
+  "category": "Code",
+  "exampleQueries": [
+    "看看这个项目在 Codex、MiniMax 和 Antigravity 里最近聊了什么。",
+    "搜索其他 Agent 之前关于登录模块的讨论。",
+    "读一下 Codex 里上一个会话的完整对话。"
+  ],
+  "apps": [],
+  "mcpServers": [
+    "servers.mcp.json"
+  ],
+  "skills": [
+    "skills/agent-chat-bridge/SKILL.md"
+  ]
+}

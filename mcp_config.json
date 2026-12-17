@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "chat-bridge": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/lib/server.mjs"
+      ]
+    }
+  }
+}

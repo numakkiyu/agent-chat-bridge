@@ -1,0 +1,20 @@
+{
+  "name": "agent-chat-bridge",
+  "interface": {
+    "displayName": "Agent Chat Bridge"
+  },
+  "plugins": [
+    {
+      "name": "agent-chat-bridge",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

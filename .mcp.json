@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "chat-bridge": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "./lib/server.mjs"
+      ],
+      "cwd": ".",
+      "tool_timeout_sec": 180,
+      "env_vars": [
+        "HOME",
+        "USERPROFILE",
+        "PATH",
+        "CODEX_HOME",
+        "MINIMAX_DATA_DIR",
+        "CHAT_BRIDGE_PROJECT",
+        "CHAT_BRIDGE_DEBUG",
+        "CHAT_BRIDGE_CODEX_HOME",
+        "CHAT_BRIDGE_MINIMAX_HOME",
+        "CHAT_BRIDGE_ANTIGRAVITY_HOME",
+        "LOCALAPPDATA",
+        "APPDATA",
+        "TMPDIR",
+        "TEMP",
+        "TMP"
+      ]
+    }
+  }
+}

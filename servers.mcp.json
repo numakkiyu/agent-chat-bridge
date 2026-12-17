@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "chat-bridge": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "./lib/server.mjs"
+      ],
+      "env": {},
+      "description": "跨 Agent 对话检索：列出、阅读、搜索 Codex / MiniMax Code / Antigravity 的本地会话（只读）。",
+      "timeout": 180000
+    }
+  }
+}

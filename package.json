@@ -1,0 +1,16 @@
+{
+  "name": "agent-chat-bridge",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "让 Codex、MiniMax Code 与 Antigravity 在同一个项目里互相检索聊天对话的只读插件（一份实现，三份清单）。",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "check": "node --check lib/server.mjs && node --check lib/format.mjs && node --check lib/paths.mjs && node --check lib/sqlite.mjs && node --check lib/util.mjs && node --check lib/readers/index.mjs && node --check lib/readers/codex.mjs && node --check lib/readers/minimax.mjs && node --check lib/readers/antigravity.mjs && node --check scripts/install.mjs && node --check scripts/selftest.mjs && node --check scripts/smoke-mcp.mjs",
+    "test": "node scripts/selftest.mjs",
+    "smoke": "node scripts/smoke-mcp.mjs",
+    "install": "node scripts/install.mjs"
+  }
+}
